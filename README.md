@@ -1,5 +1,5 @@
 <p align='center'>
-    <img src="https://capsule-render.vercel.app/api?type=venom&color=E6F3FF&height=300&section=header&text=WEB%20ARCHITECTER&fontSize=75&fontColor=7C3AED&animation=fadeIn&fontAlignY=38&desc=%EC%86%A1%ED%95%98%EC%84%B1%EC%9E%85%EB%8B%88%EB%8B%A4!&descSize=25&descAlignY=55"/>
+    <img src="https://capsule-render.vercel.app/api?type=venom&color=E6F3FF&height=300&section=header&text=CODE%20ARCHITECTER&fontSize=75&fontColor=7C3AED&animation=fadeIn&fontAlignY=38&desc=%EC%86%A1%ED%95%98%EC%84%B1%EC%9E%85%EB%8B%88%EB%8B%A4!&descSize=25&descAlignY=55"/>
 </p>
 <p align="center">    
   <a href="mailto:ssongsyj0203@gmail.com">
