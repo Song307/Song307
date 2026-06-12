@@ -25,9 +25,9 @@
 
 <a href="https://git.io/streak-stats">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=song307&theme=transparent&hide_border=true&border_radius=1&card_width=1000"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=song307&hide_border=true&border_radius=1&card_width=1000"/>
-    <img src="https://streak-stats.demolab.com?user=song307&hide_border=true&border_radius=1&card_width=700"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=HaSung2&theme=transparent&hide_border=true&border_radius=1&card_width=1000"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=HaSung2&hide_border=true&border_radius=1&card_width=1000"/>
+    <img src="https://streak-stats.demolab.com?user=HaSung2&hide_border=true&border_radius=1&card_width=700"/>
   </picture>
 </a>
 
@@ -89,8 +89,8 @@ developer = {
 | 기간 | 프로젝트 | 담당 | 기술스택 |
 |:---:|---|:---:|---|
 | 25.04 ~ 25.10 | [**WithU**](https://github.com/DMU-NextLevel) · 동양미래대 졸업작품 | FE · Design | ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white) |
-| 25.09 ~ 25.11 | [**Toolix**](https://github.com/Song307/Toolix) · AI 기반 Rich Text Editor | FS | ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) |
-| 26.04 ~ 26.05 | [**TruthLens**](https://github.com/Song307/TruthLens) · 딥페이크 탐지 서비스 | FS · AI | ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) |
+| 25.09 ~ 25.11 | [**Toolix**](https://github.com/HaSung2/Toolix) · AI 기반 Rich Text Editor | FS | ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) |
+| 26.04 ~ 26.05 | [**TruthLens**](https://github.com/HaSung2/TruthLens) · 딥페이크 탐지 서비스 | FS · AI | ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) |
 </details>
 
 ---
@@ -111,11 +111,11 @@ developer = {
 <code><img height="20" alt="aws" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg"></code>
 
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=song307&theme=github-compact&hide_border=true&radius=16&height=225&days=31"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=HaSung2&theme=github-compact&hide_border=true&radius=16&height=225&days=31"/>
 
 
 
-| <a href="https://github.com/song307/github-readme-stats"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=song307&show_icons=true&include_all_commits=true&theme=dark&hide_border=true"/><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=song307&show_icons=true&include_all_commits=true&theme=buefy&hide_border=true"/><img align="center" src="https://github-readme-stats.vercel.app/api?username=song307&show_icons=true&include_all_commits=true&theme=buefy&hide_border=true"/></picture></a> | <a href="https://github.com/song307/github-readme-stats"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=song307&layout=compact&theme=dark&hide_border=true"/><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=song307&layout=compact&theme=buefy&hide_border=true"/><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=song307&layout=compact&theme=buefy&hide_border=true"/></picture></a> |
+| <a href="https://github.com/HaSung2/github-readme-stats"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=HaSung2&show_icons=true&include_all_commits=true&theme=dark&hide_border=true"/><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=HaSung2&show_icons=true&include_all_commits=true&theme=buefy&hide_border=true"/><img align="center" src="https://github-readme-stats.vercel.app/api?username=HaSung2&show_icons=true&include_all_commits=true&theme=buefy&hide_border=true"/></picture></a> | <a href="https://github.com/HaSung2/github-readme-stats"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=HaSung2&layout=compact&theme=dark&hide_border=true"/><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=HaSung2&layout=compact&theme=buefy&hide_border=true"/><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HaSung2&layout=compact&theme=buefy&hide_border=true"/></picture></a> |
 | ------------- | ------------- |
 
 
