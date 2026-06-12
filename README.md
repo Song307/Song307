@@ -54,7 +54,7 @@ developer = {
   
 ---
 
-> **💼 Education**
+> **Education**
 
 
 | 기간 | 내용 |
@@ -68,13 +68,13 @@ developer = {
 
 <br>
 
-> **🏆 Awards**
+> **Awards**
 - KAIST AI Vision Contest 우수작 선정 [26.06]
 
 
 <br>
 
-> **📜 Certifications**
+> **Certifications**
 
 
 - ![acquired](https://img.shields.io/badge/acquired-green?style=flat-square) Information Technology Qualification(ITQ) - MS Word, Excel, PowerPoint, Internet, 한글 [KPC]
@@ -84,7 +84,7 @@ developer = {
 
 <br>
 
-> **🛠️ Projects**
+> **Projects**
 
 | 기간 | 프로젝트 | 담당 | 기술스택 |
 |:---:|---|:---:|---|
