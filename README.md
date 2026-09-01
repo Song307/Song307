@@ -110,13 +110,3 @@ developer = {
 <code><img height="20" alt="python" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg"></code>
 <code><img height="20" alt="aws" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg"></code>
 
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=HaSung2&theme=github-compact&hide_border=true&radius=16&height=225&days=31"/>
-
-
-
-| <a href="https://github.com/HaSung2/github-readme-stats"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=HaSung2&show_icons=true&include_all_commits=true&theme=dark&hide_border=true"/><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=HaSung2&show_icons=true&include_all_commits=true&theme=buefy&hide_border=true"/><img align="center" src="https://github-readme-stats.vercel.app/api?username=HaSung2&show_icons=true&include_all_commits=true&theme=buefy&hide_border=true"/></picture></a> | <a href="https://github.com/HaSung2/github-readme-stats"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=HaSung2&layout=compact&theme=dark&hide_border=true"/><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=HaSung2&layout=compact&theme=buefy&hide_border=true"/><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HaSung2&layout=compact&theme=buefy&hide_border=true"/></picture></a> |
-| ------------- | ------------- |
-
-
----
